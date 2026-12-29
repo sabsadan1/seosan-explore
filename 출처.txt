@@ -1,0 +1,24 @@
+지도 자료
+
+© OpenStreetMap contributors. Open Database License(ODbL) 1.0에 따라 사용함.
+https://www.openstreetmap.org/copyright
+
+Overture Maps Foundation(2026-12-16판), Data from TomTom.
+https://docs.overturemaps.org/attribution
+
+본 데이터는 통계청 통계지리정보서비스(SGIS, https://sgis.kostat.go.kr)에서 공공누리 제1유형으로 개방한 행정동 경계를 가공한 것이며(가공: vuski/admdongkor, https://github.com/vuski/admdongkor), CC BY 4.0으로 배포됩니다. 읍·면·동을 묶고 모양을 단순하게 고쳐 썼습니다. 첫 화면의 작은 우리나라 지도도 이 자료로 그렸습니다.
+
+땅의 높낮이: Mapzen Terrain Tiles. Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration. Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+
+지도에서 뽑아 고친 자료(칸의 자리와 길, 땅의 높낮이)는 ODbL 1.0을 따릅니다. 자료 파일은 프로그램과 함께 받은 '지도자료' 폴더에 있습니다.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+지도는 놀이를 위해 단순하게 그린 것이라 실제와 다를 수 있습니다.
+
+글과 문제
+
+장소, 축제, 음식 설명과 문제는 한국민족문화대백과, 언론 보도, 관광 안내를 참고해 새로 썼습니다.
+
+그림과 모형
+
+모형과 화면의 그림은 Claude로 만들었습니다. 실제 모습을 단순하게 나타낸 것입니다.
